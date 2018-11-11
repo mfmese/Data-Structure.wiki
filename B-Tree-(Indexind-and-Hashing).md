@@ -12,6 +12,7 @@
 * * primary key örnektir. primary key clustering index olarak da bilinir.
 * Secondary Index
 * * non-clustering index olarak da bilinir. 
+* * secondary index dense bir indextir.
 * **Index-Sequantial** file
 * * primary index ile sıralı bir şekilde oluşturulmuş dosyadır.
 * **Dense Index** Files (Yoğun index)
